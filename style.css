@@ -14,7 +14,8 @@
 
 body {
     min-height: 100vh;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
 
     font-family:
         "Segoe UI",
@@ -772,5 +773,65 @@ footer {
 
     footer {
         font-size: 8px;
+    }
+}
+
+/* =========================
+   ADDITIONAL BRAND FOOTER
+   Separate from the original scene and original footer.
+========================= */
+
+.realm-footer {
+    position: relative;
+    z-index: 20;
+    width: 100%;
+    min-height: 48px;
+    padding: 16px 5%;
+    background: rgba(5, 5, 17, 0.95);
+    border-top: 1px solid rgba(245, 215, 122, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+}
+
+.realm-footer a {
+    color: #c8b6ed;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.realm-footer .footer-credit {
+    color: #a99b78;
+}
+
+.realm-footer .footer-name {
+    color: #f5d77a;
+    font-weight: bold;
+}
+
+.realm-footer .footer-brands {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.realm-footer .footer-brands span {
+    color: #f5d77a;
+}
+
+.realm-footer .footer-copy {
+    color: rgba(201,196,221,0.65);
+}
+
+@media (max-width: 650px) {
+    .realm-footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        padding: 13px 8px;
+        gap: 10px 16px;
     }
 }
