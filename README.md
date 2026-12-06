@@ -32,11 +32,6 @@ A cinematic cyber-noir 404 error page featuring a rain-soaked midnight city, atm
 - **CSS3** — Layout, neon lighting, rain animations, reflections, and visual effects
 - **JavaScript** — Dynamic rain generation, interactive splash effects, and navigation
 
-## 🌐 Live Demo
-
-- [🌐 GitHub Pages](https://starvixhub.github.io/404-Rainy-Cyber-Noir-404/)
-- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a09f9f-43d5-74ca-b635-2934d9b84a33)
-
 ## 📸 Preview
 
 ## 📁 Project Structure
@@ -67,6 +62,11 @@ git clone https://github.com/Starvixhub/404-Rainy-Cyber-Noir-404.git
 ```
 
 Open `index.html` in your browser, or deploy the repository using GitHub Pages.
+
+## 🌐 Live Demo
+
+- [🌐 GitHub Pages](https://starvixhub.github.io/404-Rainy-Cyber-Noir-404/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a09f9f-43d5-74ca-b635-2934d9b84a33)
 
 ## 📄 License
 
