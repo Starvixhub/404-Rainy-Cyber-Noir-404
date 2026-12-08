@@ -32,8 +32,6 @@ A cinematic cyber-noir 404 error page featuring a rain-soaked midnight city, atm
 - **CSS3** — Layout, neon lighting, rain animations, reflections, and visual effects
 - **JavaScript** — Dynamic rain generation, interactive splash effects, and navigation
 
-## 📸 Preview
-
 ## 📁 Project Structure
 
 ```text
@@ -70,7 +68,7 @@ Open `index.html` in your browser, or deploy the repository using GitHub Pages.
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
 ## Author
 
