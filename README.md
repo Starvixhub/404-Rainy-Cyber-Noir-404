@@ -70,9 +70,9 @@ Open `index.html` in your browser, or deploy the repository using GitHub Pages.
 
 This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
-## Author
+## Design & Development
 
-**StarvixHub**
+**StarvixHub** | **StarvixDev**
 
 Designed and developed by **Sina Rezaei**.
 
